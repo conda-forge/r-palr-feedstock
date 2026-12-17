@@ -3,7 +3,7 @@
 
 package:
   name: r-palr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 34c417725d649d4dbcb841399513655e2a8b8f0fd4b1edd77243bc5349f15f30
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
